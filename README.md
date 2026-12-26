@@ -53,49 +53,6 @@ Java, Spring Boot
 PHP
 SQL, MySQL
 REST APIs
----
-
-## 🚀 Projects
-
-💰 4. QuickLoan — Web Application Deployment on AWS
-A PHP-based loan web application deployed on AWS, focusing on web server configuration, application hosting, database connectivity, and scalable infrastructure.
-
-Key Highlights
-
-Hosted the PHP application on Amazon EC2.
-Configured Nginx as the web server.
-Installed and configured PHP-FPM.
-Integrated Amazon RDS for database connectivity.
-Worked with AWS networking and security configurations.
-Configured Application Load Balancing and Auto Scaling.
-Used Amazon S3 for application assets.
-Practiced application deployment and troubleshooting.
-Architecture Flow:
-
-User → Application Load Balancer → EC2 Instances (Nginx + PHP-FPM) → Amazon RDS / Amazon S3
-
-Tech Stack: AWS EC2, VPC, ALB, Auto Scaling, RDS, S3, Linux, Nginx, PHP, PHP-FPM, MySQL
-
-
-📜 Certifications & Learning
-☁️ AWS Cloud Practitioner Essentials
-🛠️ Currently strengthening AWS, DevOps, Kubernetes, Linux, Docker, and CI/CD skills
-
-
----
-
-## 📫 Connect With Me
-
-💻 GitHub: https://github.com/sourabhshiudkar09
-📧 Email: sourabhshiudkar09@gmail.com
-💼 LinkedIn: https://www.linkedin.com/in/sourabh-shiudkar-b6b933418
-
----
-
-⚡ Fun Fact
-I enjoy troubleshooting Linux issues, automating repetitive tasks, exploring AWS services, working with Kubernetes, and learning how DevOps practices make application deployments more reliable. ☁️ 🚀
-
-⭐ Thanks for visiting my profile! 
 
 ---
 
@@ -145,3 +102,71 @@ I enjoy troubleshooting Linux issues, automating repetitive tasks, exploring AWS
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+---
+
+## 🚀 Projects
+
+## 🚀 Featured Projects
+
+### 💰 Quick Loan Web Application Deployment on AWS
+
+**Project Description:**
+
+Developed and deployed a PHP-based Quick Loan Web Application using AWS Cloud Services.
+
+**🛠️ Technology Stack:**
+- PHP
+- MySQL
+- Linux
+- Nginx
+
+**☁️ AWS Services Used:**
+- Amazon EC2
+- Amazon VPC
+- Amazon RDS
+- Amazon S3
+- IAM
+- Application Load Balancer (ALB)
+- Auto Scaling
+- CloudWatch
+
+**🏗️ Architecture Flow:**
+
+User → Application Load Balancer → EC2 (Nginx + PHP) → Amazon RDS / S3
+
+**✨ Key Features:**
+- PHP-based web application hosting.
+- Database connectivity using MySQL.
+- AWS cloud infrastructure configuration.
+- Web server configuration using Nginx.
+- Application monitoring and troubleshooting.
+
+**🎯 Project Objective:**
+
+To understand cloud infrastructure, web application deployment, AWS networking, and database integration.
+
+---
+
+📜 Certifications & Learning
+☁️ AWS Cloud Practitioner Essentials
+🛠️ Currently strengthening AWS, DevOps, Kubernetes, Linux, Docker, and CI/CD skills
+
+
+---
+
+## 📫 Connect With Me
+
+💻 GitHub: https://github.com/sourabhshiudkar09
+📧 Email: sourabhshiudkar09@gmail.com
+💼 LinkedIn: https://www.linkedin.com/in/sourabh-shiudkar-b6b933418
+
+---
+
+⚡ Fun Fact
+I enjoy troubleshooting Linux issues, automating repetitive tasks, exploring AWS services, working with Kubernetes, and learning how DevOps practices make application deployments more reliable. ☁️ 🚀
+
+⭐ Thanks for visiting my profile! 
+
+---
+
