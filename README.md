@@ -109,62 +109,82 @@ REST APIs
 
 ## 🚀 Featured Projects
 
-### 💰 Quick Loan Web Application Deployment on AWS
+# 💰 Quick Loan Web Application Deployment on AWS
 
-**Project Description:**
+## 📌 Project Description
 
-Developed and deployed a PHP-based Quick Loan Web Application using AWS Cloud Services.
+A PHP-based loan web application deployed on AWS, focusing on web server configuration, application hosting, database connectivity, and scalable infrastructure.
 
-**🛠️ Technology Stack:**
-- PHP
-- MySQL
-- Linux
-- Nginx
+## 🚀 Key Highlights
 
-**☁️ AWS Services Used:**
-- Amazon EC2
-- Amazon VPC
-- Amazon RDS
-- Amazon S3
-- IAM
+- Hosted the PHP application on Amazon EC2.
+- Configured Nginx as the web server.
+- Installed and configured PHP-FPM.
+- Integrated Amazon RDS for database connectivity.
+- Worked with AWS networking and security configurations.
+- Configured Application Load Balancing and Auto Scaling.
+- Used Amazon S3 for application assets.
+- Practiced application deployment and troubleshooting.
+
+## 🏗️ Architecture Flow
+
+User → Application Load Balancer → EC2 Instances (Nginx + PHP-FPM) → Amazon RDS / Amazon S3
+
+## 🛠️ Tech Stack
+
+- AWS EC2
+- AWS VPC
 - Application Load Balancer (ALB)
 - Auto Scaling
-- CloudWatch
+- Amazon RDS
+- Amazon S3
+- Linux
+- Nginx
+- PHP
+- PHP-FPM
+- MySQL
 
-**🏗️ Architecture Flow:**
+## 🏅 Project Technology Badges
 
-User → Application Load Balancer → EC2 (Nginx + PHP) → Amazon RDS / S3
-
-**✨ Key Features:**
-- PHP-based web application hosting.
-- Database connectivity using MySQL.
-- AWS cloud infrastructure configuration.
-- Web server configuration using Nginx.
-- Application monitoring and troubleshooting.
-
-**🎯 Project Objective:**
-
-To understand cloud infrastructure, web application deployment, AWS networking, and database integration.
-
----
-
-### 💻 Project Technology Badges
-
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![EC2](https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white)
+![VPC](https://img.shields.io/badge/VPC-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![S3](https://img.shields.io/badge/S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
+![RDS](https://img.shields.io/badge/RDS-527FFF?style=for-the-badge&logo=amazonrds&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![EC2](https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white)
-![S3](https://img.shields.io/badge/S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
-![RDS](https://img.shields.io/badge/RDS-527FFF?style=for-the-badge&logo=amazonrds&logoColor=white)
 
+## 🎯 Project Objective
+
+To gain practical experience in AWS cloud infrastructure, PHP application deployment, database connectivity, and scalable web hosting.
+
+## 👨‍💻 Author
+
+Sourabh Shiudkar
+
+GitHub: https://github.com/sourabhshiudkar09
 ---
 
 📜 Certifications & Learning
 ☁️ AWS Cloud Practitioner Essentials
 🛠️ Currently strengthening AWS, DevOps, Kubernetes, Linux, Docker, and CI/CD skills
 
+---
+## GitHub Stats
+
+## 📊 GitHub Stats
+
+![Stats](https://github-readme-stats.vercel.app/api?username=sourabhshiudkar09&show_icons=true&theme=tokyonight)
+
+## 💻 Most Used Languages
+
+![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sourabhshiudkar09&layout=compact&theme=tokyonight)
+
+## 🔥 GitHub Streak
+
+![Streak](https://streak-stats.demolab.com/?user=sourabhshiudkar09&theme=tokyonight)
 
 ---
 
